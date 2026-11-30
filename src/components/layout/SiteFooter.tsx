@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
 import brokerageLogo from "@/assets/images/kw-golden-isles-footer.png";
+import luxuryLogo from "@/assets/images/kw-luxury-logo.png";
 import { AGENT, FOOTER_EXTRA_LINKS, NAV_LINKS } from "@/lib/content";
 import { ArrowButton } from "../ui/ArrowButton";
 import { BrokerageBadge, EqualHousing, Wordmark } from "../ui/Brand";
@@ -66,6 +67,9 @@ export function SiteFooter() {
             </p>
             <div className="mt-4 inline-flex rounded-lg bg-white px-2.5 py-1.5">
               <Image src={brokerageLogo} alt="Keller Williams Realty Golden Isles" className="h-auto w-[210px]" />
+            </div>
+            <div className="mt-3 flex w-[230px] justify-center rounded-lg bg-white px-2.5 py-2">
+              <Image src={luxuryLogo} alt="Keller Williams Luxury" className="h-auto w-[160px]" />
             </div>
           </div>
 

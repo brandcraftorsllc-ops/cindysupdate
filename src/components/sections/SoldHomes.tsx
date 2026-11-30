@@ -9,7 +9,7 @@ export function SoldHomes() {
       id="sold"
       eyebrow="Sold"
       heading={[{ t: "From cottages to " }, { t: "island estates.", italic: true }]}
-      intro="Every sale gets the same care, whatever the price — from a Brunswick lot to a family home on St. Simons."
+      intro="Every sale gets the same care, whatever the price."
       listings={SOLD_LISTINGS}
       className="bg-salt"
       footnote={

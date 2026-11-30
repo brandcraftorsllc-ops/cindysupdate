@@ -116,7 +116,7 @@ export function IslandLife() {
                 className="pointer-events-none absolute bottom-4 left-5 hidden rounded-full bg-white/85 px-3 py-1 font-body text-[0.72rem] font-semibold uppercase text-teal lg:block"
                 style={{ letterSpacing: "0.18em" }}
               >
-                St. Simons · Sea Island · Jekyll · Brunswick · Darien
+                The Golden Isles
               </span>
             </div>
           </Reveal>

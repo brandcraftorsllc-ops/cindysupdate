@@ -169,6 +169,16 @@ export const COMMUNITIES: Community[] = [
     x: 24.2,
     y: 11.8,
   },
+  {
+    id: "st-marys",
+    name: "St. Marys",
+    pinLabel: "St. Marys",
+    blurb: "A historic riverfront town near the Florida line — and the gateway to Cumberland Island.",
+    image: stMarysGolf,
+    alt: "A golf green with a red flag, marsh grasses and live oaks under a bright sky",
+    x: 15,
+    y: 80,
+  },
 ];
 
 /** The six topics and matching photos from cindybairdrealtor.com. */

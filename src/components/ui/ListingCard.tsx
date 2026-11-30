@@ -47,7 +47,7 @@ export function ListingCard({
         {!(hideSoldStatus && listing.status === "Sold") ? (
           <span
             className={cn(
-              "absolute left-4 top-4 rounded-full px-3 py-1.5 font-body text-[0.72rem] font-semibold uppercase shadow-sm",
+              "absolute left-4 top-4 rounded-full px-4 py-2 font-body text-[0.88rem] font-semibold uppercase shadow-sm",
               STATUS_STYLES[listing.status],
             )}
             style={{ letterSpacing: "0.18em" }}
