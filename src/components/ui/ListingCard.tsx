@@ -11,7 +11,7 @@ const STATUS_STYLES: Record<Listing["status"], string> = {
   Sold: "bg-teal text-white",
 };
 
-/** Property card used by Featured Listings and Recently Sold. */
+/** Property card used by Sold carousel and portfolio grids. */
 export function ListingCard({
   listing,
   sizes = "(min-width: 1024px) 380px, (min-width: 640px) 50vw, 100vw",

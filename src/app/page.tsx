@@ -1,6 +1,5 @@
 import { BuySell } from "@/components/sections/BuySell";
 import { DesignEye } from "@/components/sections/design-eye/DesignEye";
-import { FeaturedListings } from "@/components/sections/FeaturedListings";
 import { Hero } from "@/components/sections/hero/Hero";
 import { HomeValue } from "@/components/sections/HomeValue";
 import { IslandLife } from "@/components/sections/island-life/IslandLife";
@@ -18,7 +17,6 @@ export default function HomePage() {
       <BuySell />
       <MeetCindy />
       <Lifestyle />
-      <FeaturedListings />
       <DesignEye />
       <SoldHomes />
       <NeighborhoodGuides />

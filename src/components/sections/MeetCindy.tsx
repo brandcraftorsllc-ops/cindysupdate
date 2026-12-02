@@ -15,25 +15,26 @@ export function MeetCindy() {
         <Picture src={IMAGES.liveOakAvenue} alt="" className="h-full w-full" />
       </div>
       <div className="shell relative py-20 sm:py-24 lg:py-28">
-        <div className="grid items-center gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-14">
-          <Reveal>
-            <div className="relative mx-auto w-full max-w-[380px]">
-              <div className="overflow-hidden rounded-[32px] border-4 border-white shadow-[0_40px_90px_-50px_rgb(24_103_109/0.7)]">
+        <div className="grid gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:items-stretch lg:gap-14">
+          <Reveal className="h-full">
+            <div className="relative mx-auto h-full w-full max-w-[380px] pb-8 lg:max-w-none lg:pb-10">
+              <div className="relative h-full min-h-[440px] overflow-hidden rounded-[32px] border-4 border-white shadow-[0_40px_90px_-50px_rgb(24_103_109/0.7)]">
                 <Image
                   src={IMAGES.cindyPortraitPorch}
                   alt="Cindy Baird, REALTOR®, in a white linen blazer on a porch beneath live oaks"
-                  sizes="380px"
+                  fill
+                  sizes="(min-width: 1024px) 36vw, 380px"
                   placeholder="blur"
-                  className="aspect-[3/4] h-auto w-full object-cover object-top"
+                  className="object-cover object-top"
                 />
               </div>
-              <div className="glass-sm absolute -bottom-5 left-1/2 w-[86%] -translate-x-1/2 px-4 py-3 text-center">
+              <div className="glass-sm absolute bottom-0 left-1/2 w-[86%] -translate-x-1/2 px-4 py-3 text-center">
                 <p className="font-body text-[0.8rem] font-semibold text-teal">Born in Georgia · Home on St. Simons</p>
               </div>
             </div>
           </Reveal>
-          <Reveal delay={0.1}>
-            <div className="card p-7 sm:p-9 lg:p-10">
+          <Reveal delay={0.1} className="h-full">
+            <div className="card flex h-full flex-col p-7 sm:p-9 lg:p-10">
               <p className="eyebrow text-teal">Meet Cindy</p>
               <AnimatedHeading
                 as="h2"

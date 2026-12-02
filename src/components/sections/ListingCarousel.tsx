@@ -12,7 +12,6 @@ const ARROW =
 
 /**
  * Horizontally scrolling showcase of listing cards with prev/next controls.
- * Shared by "Featured listings" and "Sold" so both look identical.
  */
 export function ListingCarousel({
   id,
@@ -20,6 +19,7 @@ export function ListingCarousel({
   heading,
   intro,
   listings,
+  cta,
   footnote,
   hideSoldStatus = false,
   className,
@@ -29,6 +29,7 @@ export function ListingCarousel({
   heading: HeadingPart[];
   intro?: ReactNode;
   listings: Listing[];
+  cta?: ReactNode;
   footnote?: ReactNode;
   hideSoldStatus?: boolean;
   className?: string;
@@ -77,7 +78,10 @@ export function ListingCarousel({
           ))}
         </div>
 
-        {footnote ? <p className="mt-4 max-w-[640px] text-[0.85rem] leading-relaxed text-ink">{footnote}</p> : null}
+        {cta ? <div className="mt-8 flex flex-wrap items-center justify-center gap-4">{cta}</div> : null}
+        {footnote ? (
+          <p className="mx-auto mt-5 max-w-[640px] text-center text-[0.85rem] leading-relaxed text-ink">{footnote}</p>
+        ) : null}
       </div>
     </section>
   );
