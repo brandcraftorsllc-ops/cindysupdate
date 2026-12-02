@@ -8,11 +8,9 @@ import luxuryLogo from "@/assets/images/kw-luxury-logo.png";
 import { AGENT, FOOTER_EXTRA_LINKS, NAV_LINKS } from "@/lib/content";
 import { ArrowButton } from "../ui/ArrowButton";
 import { BrokerageBadge, EqualHousing, Wordmark } from "../ui/Brand";
-import { Facebook, Instagram, Mail, MapPin, Phone } from "../ui/Icons";
+import { Mail, MapPin, Phone } from "../ui/Icons";
 import { TalkDialog } from "../ui/LeadDialogs";
-
-const SOCIAL =
-  "grid h-11 w-11 place-items-center rounded-full border border-white/30 text-white/90 transition-colors hover:border-seaglass hover:text-seaglass";
+import { SocialLinks } from "../ui/SocialLinks";
 
 function ColumnTitle({ children }: { children: React.ReactNode }) {
   return (
@@ -41,15 +39,7 @@ export function SiteFooter() {
               Guiding you home with care, creativity and coastal insight — across St. Simons Island and the Golden Isles.
             </p>
             <p className="mt-3 font-script text-[1.25rem] leading-none text-seaglass">Home Sweet Agent</p>
-            <div className="mt-6 flex items-center gap-3">
-              {/* TODO: replace with Cindy's own Facebook / Instagram profile URLs (not listed on her current site). */}
-              <a href="https://www.facebook.com/" target="_blank" rel="noreferrer noopener" aria-label="Cindy Baird on Facebook" className={SOCIAL}>
-                <Facebook className="h-4 w-4" aria-hidden="true" />
-              </a>
-              <a href="https://www.instagram.com/" target="_blank" rel="noreferrer noopener" aria-label="Cindy Baird on Instagram" className={SOCIAL}>
-                <Instagram className="h-4 w-4" aria-hidden="true" />
-              </a>
-            </div>
+            <SocialLinks tone="light" className="mt-6" />
           </div>
 
           <div>

@@ -73,6 +73,22 @@ export const AGENT = {
   homeSearchUrl: "https://cindybairdrealtor.com/home-search/listings",
 };
 
+/** Cindy's public social profiles. */
+export const SOCIAL_LINKS = [
+  {
+    label: "Facebook",
+    href: "https://www.facebook.com/p/Cindy-Baird-Realtor-Keller-Williams-100063465941901/",
+  },
+  {
+    label: "Instagram",
+    href: "https://www.instagram.com/cindy.baird1/",
+  },
+  {
+    label: "LinkedIn",
+    href: "https://www.linkedin.com/in/cynthia-baird-b39a2426",
+  },
+] as const;
+
 /** Career figures as published on cindybairdrealtor.com (home page). */
 export const STATS = [
   { value: "50+", label: "Closed sales" },

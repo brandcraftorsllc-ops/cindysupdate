@@ -5,6 +5,7 @@ import { ContactForm } from "@/components/page/ContactForm";
 import { PageHero } from "@/components/page/PageHero";
 import { Mail, MapPin, Phone } from "@/components/ui/Icons";
 import { Reveal } from "@/components/ui/Motion";
+import { SocialLinks } from "@/components/ui/SocialLinks";
 import { AGENT, AREAS_SERVED, IMAGES } from "@/lib/content";
 
 const description =
@@ -108,6 +109,9 @@ export default function ContactPage() {
               <p className="mt-6 text-[0.88rem] text-ink/85">
                 {AGENT.license} · Each office is independently owned and operated.
               </p>
+
+              <h2 className="eyebrow mt-8 text-teal">Follow along</h2>
+              <SocialLinks tone="dark" className="mt-4" />
 
               <h2 className="eyebrow mt-8 text-teal">Areas I serve</h2>
               <p className="mt-3 text-[0.98rem] leading-relaxed text-ink">{AREAS_SERVED.join(" · ")}</p>
