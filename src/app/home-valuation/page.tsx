@@ -3,7 +3,6 @@ import { PageHero } from "@/components/page/PageHero";
 import { HomeValue } from "@/components/sections/HomeValue";
 import { ArrowButton } from "@/components/ui/ArrowButton";
 import { AnimatedHeading, Reveal } from "@/components/ui/Motion";
-import { AGENT } from "@/lib/content";
 
 const description =
   "Discover what your Golden Isles home is worth with a personalized valuation from Cindy Baird, REALTOR®. Learn how home valuations, comparative market analyses and appraisals work.";
@@ -119,9 +118,6 @@ export default function HomeValuationPage() {
                 parts={[{ t: "Two accurate ways to " }, { t: "value a home.", italic: true }]}
               />
             </div>
-            <ArrowButton href={AGENT.homeSearchUrl} variant="light">
-              Start Your Property Search
-            </ArrowButton>
           </div>
           <div className="mt-10 grid gap-5 lg:grid-cols-2">
             {METHODS.map((m, i) => (

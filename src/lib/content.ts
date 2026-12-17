@@ -70,7 +70,6 @@ export const AGENT = {
   cityLine: "St. Simons Island, GA 31522",
   address: "122 Island Professional Park, St. Simons Island, GA 31522",
   existingSite: "https://cindybairdrealtor.com",
-  homeSearchUrl: "https://cindybairdrealtor.com/home-search/listings",
 };
 
 /** Cindy's public social profiles. */
@@ -104,7 +103,6 @@ export const NAV_LINKS = [
   { label: "About", href: "/about" },
   { label: "Buy", href: "/#buying" },
   { label: "Sell", href: "/#selling" },
-  { label: "Home Search", href: AGENT.homeSearchUrl },
   { label: "Portfolio", href: "/properties" },
   { label: "Contact", href: "/contact" },
 ];

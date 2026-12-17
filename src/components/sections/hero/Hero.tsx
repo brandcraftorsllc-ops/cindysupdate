@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { AGENT, HERO_VIDEO, IMAGES, STATS } from "@/lib/content";
+import { HERO_VIDEO, IMAGES, STATS } from "@/lib/content";
 import { BackgroundVideo } from "../../ui/BackgroundVideo";
 import { ArrowButton } from "../../ui/ArrowButton";
 import { AnimatedHeading, Reveal } from "../../ui/Motion";
@@ -42,10 +42,7 @@ export function Hero() {
               neighbor&apos;s heart.
             </p>
             <div className="mt-8 flex flex-wrap items-center gap-3">
-              <ArrowButton href={AGENT.homeSearchUrl} variant="primary">
-                Start My Home Search
-              </ArrowButton>
-              <ArrowButton href="#home-value" variant="light">
+              <ArrowButton href="#home-value" variant="primary">
                 What&apos;s My Home Worth?
               </ArrowButton>
             </div>
