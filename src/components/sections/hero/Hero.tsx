@@ -1,9 +1,8 @@
 import Image from "next/image";
-import { HERO_VIDEO, IMAGES, STATS } from "@/lib/content";
+import { AGENT, HERO_VIDEO, IMAGES, STATS } from "@/lib/content";
 import { BackgroundVideo } from "../../ui/BackgroundVideo";
 import { ArrowButton } from "../../ui/ArrowButton";
 import { AnimatedHeading, Reveal } from "../../ui/Motion";
-import { HomeSearch } from "./HomeSearch";
 
 export function Hero() {
   return (
@@ -16,7 +15,7 @@ export function Hero() {
       />
 
       <div className="relative flex min-h-[100svh] flex-col">
-        <div className="shell grid flex-1 items-center gap-10 pb-10 pt-32 sm:pt-36 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)] lg:gap-14">
+        <div className="shell grid flex-1 items-center mb-[84px] gap-10 pb-10 pt-32 md:mb-0 sm:pt-36 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)] lg:gap-14">
           {/* Soft white halo keeps hero text legible directly over the video (no overlay layer). */}
           <div className="max-w-[640px] [text-shadow:0_1px_2px_rgb(255_255_255/0.95),0_0_14px_rgb(255_255_255/0.95),0_0_32px_rgb(255_255_255/0.9)]">
             <div className="flex items-center gap-3">
@@ -43,7 +42,7 @@ export function Hero() {
               neighbor&apos;s heart.
             </p>
             <div className="mt-8 flex flex-wrap items-center gap-3">
-              <ArrowButton href="#search" variant="primary">
+              <ArrowButton href={AGENT.homeSearchUrl} variant="primary">
                 Start My Home Search
               </ArrowButton>
               <ArrowButton href="#home-value" variant="light">
@@ -75,9 +74,6 @@ export function Hero() {
               />
             </div>
           </Reveal>
-        </div>
-        <div id="search" className="shell mb-[84px] scroll-mt-4 pb-8 pt-4 sm:pb-10 md:mb-0">
-          <HomeSearch />
         </div>
       </div>
     </section>

@@ -19,7 +19,7 @@ export const metadata: Metadata = {
 };
 
 const QUICK_LINKS = [
-  { label: "Home Search", href: "/#search" },
+  { label: "Home Search", href: AGENT.homeSearchUrl },
   { label: "Home Valuation", href: "/home-valuation" },
   { label: "About Cindy", href: "/about" },
 ];

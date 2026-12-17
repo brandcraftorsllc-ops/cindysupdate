@@ -4,7 +4,7 @@ import { PageHero } from "@/components/page/PageHero";
 import { HomeSweetHomeCta } from "@/components/sections/Testimonials";
 import { ArrowButton } from "@/components/ui/ArrowButton";
 import { NEIGHBORHOODS } from "@/data/neighborhoods";
-import { IMAGES } from "@/lib/content";
+import { AGENT, IMAGES } from "@/lib/content";
 
 const description =
   "Neighborhood guides to St. Simons Island, Sea Island, Jekyll Island, Brunswick, Darien and St. Marys from Cindy Baird, REALTOR® — and the homes she has sold in each.";
@@ -31,7 +31,7 @@ export default function NeighborhoodsPage() {
         image={IMAGES.stSimonsPier}
         imageAlt="The St. Simons Island pier stretching over calm water beside a rock-lined beach"
       >
-        <ArrowButton href="/#search" variant="primary">
+        <ArrowButton href={AGENT.homeSearchUrl} variant="primary">
           Start Your Property Search
         </ArrowButton>
       </PageHero>

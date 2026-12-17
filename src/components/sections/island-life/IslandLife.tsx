@@ -113,7 +113,7 @@ export function IslandLife() {
                 );
               })}
               <span
-                className="pointer-events-none absolute bottom-4 left-5 hidden rounded-full bg-white/85 px-3 py-1 font-body text-[0.72rem] font-semibold uppercase text-teal lg:block"
+                className="pointer-events-none absolute right-5 top-4 hidden rounded-full bg-white/85 px-3 py-1 font-body text-[0.72rem] font-semibold uppercase text-teal lg:block"
                 style={{ letterSpacing: "0.18em" }}
               >
                 The Golden Isles

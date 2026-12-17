@@ -104,7 +104,7 @@ export const NAV_LINKS = [
   { label: "About", href: "/about" },
   { label: "Buy", href: "/#buying" },
   { label: "Sell", href: "/#selling" },
-  { label: "Home Search", href: "/#search" },
+  { label: "Home Search", href: AGENT.homeSearchUrl },
   { label: "Portfolio", href: "/properties" },
   { label: "Contact", href: "/contact" },
 ];
@@ -163,7 +163,7 @@ export const COMMUNITIES: Community[] = [
     image: jekyllBeach,
     alt: "Aerial view of a wide Jekyll Island beach with a coastal path and palm trees",
     x: 64.8,
-    y: 89.5,
+    y: 82,
   },
   {
     id: "brunswick",
@@ -193,7 +193,7 @@ export const COMMUNITIES: Community[] = [
     image: stMarysGolf,
     alt: "A golf green with a red flag, marsh grasses and live oaks under a bright sky",
     x: 15,
-    y: 80,
+    y: 90,
   },
 ];
 
