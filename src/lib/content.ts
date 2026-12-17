@@ -101,8 +101,8 @@ export const AREAS_SERVED = ["St. Simons Island", "Sea Island", "Jekyll Island",
 export const NAV_LINKS = [
   { label: "Home", href: "/" },
   { label: "About", href: "/about" },
-  { label: "Buy", href: "/#buying" },
-  { label: "Sell", href: "/#selling" },
+  { label: "Buy", href: "/buy" },
+  { label: "Sell", href: "/sell" },
   { label: "Portfolio", href: "/properties" },
   { label: "Contact", href: "/contact" },
 ];
